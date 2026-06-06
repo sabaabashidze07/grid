@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 40px;
+    text-align: center;
+    background: white;
+}
+
+h1{
+    margin-bottom: 30px;
+    font-family: cursive;
+    font-size: 40px;
+}
+
+.grid{
+    width: 1000px;
+    height: 400px;
+    margin: auto;
+
+    display: grid;
+    gap: 15px;
+
+    grid-template-columns: 2fr 3fr 1fr 1.2fr 1.5fr 0.2fr;
+    grid-template-rows: 110px 230px;
+
+    grid-template-areas:
+    "pink aqua green blue1 blue2 cyan"
+    "orange peach peach blue1 blue2 cyan";
+}
+
+.pink{
+    background: #ff0080;
+    grid-area: pink;
+}
+
+.aqua{
+    background-color: #90EE90;
+    grid-area: rgb(105, 172, 102);
+}
+
+.green{
+    background: #00b050;
+    grid-area: green;
+}
+
+.blue1{
+    background: #19b5ff;
+    grid-area: blue1;
+}
+
+.blue2{
+    background: #2399df;
+    grid-area: blue2;
+}
+
+.orange{
+    background: #ff6600;
+    grid-area: orange;
+}
+
+.peach{
+    background: #ffb380;
+    grid-area: peach;
+}
+
+.cyan{
+    background: #7cecff;
+    grid-area: cyan;
+}
